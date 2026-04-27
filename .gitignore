@@ -1,0 +1,19 @@
+# SQLite database (old)
+data/
+*.db
+*.sqlite
+
+# MySQL backups
+*.sql
+
+# Lock files
+server.lock
+*.pid
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
